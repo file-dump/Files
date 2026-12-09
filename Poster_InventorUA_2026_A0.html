@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Постер InventorUA 2026</title>
+<style>
+  @page { size: 841mm 1189mm; margin: 0; }
+  :root{
+    --navy:#0d2747; --navy2:#163a66; --blue:#1f6fd1; --yellow:#ffc928;
+    --ink:#14202e; --muted:#4b5a6b; --line:#d6dee8; --bg:#f3f6fa;
+    --green:#17a35a; --orange:#f07c1b; --red:#d9443a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:841mm;height:1189mm;background:#fff}
+  body{font-family:"Inter",sans-serif;color:var(--ink);font-size:25.5px;line-height:1.33;
+       -webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page{width:841mm;height:1189mm;display:flex;flex-direction:column;overflow:hidden;background:var(--bg)}
+
+  /* ---------- header ---------- */
+  header{flex:none;background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 70%,#1d4f8a 100%);color:#fff;
+         padding:52px 100px 48px;position:relative;overflow:hidden}
+  header::after{content:"";position:absolute;right:-160px;top:-160px;width:900px;height:900px;border-radius:50%;
+         border:70px solid rgba(255,201,40,.10)}
+  .toprow{display:flex;justify-content:space-between;align-items:flex-start;gap:60px;position:relative;z-index:1}
+  .school{font-size:36px;font-weight:600;line-height:1.3;max-width:1900px}
+  .school small{display:block;font-weight:400;opacity:.85;font-size:31px;margin-top:6px}
+  .contest{text-align:right;font-size:28px;line-height:1.35;opacity:.95}
+  .contest b{display:block;font-size:44px;color:var(--yellow);letter-spacing:1px;font-weight:800}
+  h1{position:relative;z-index:1;font-family:"Inter Display","Inter",sans-serif;font-weight:800;
+     font-size:100px;line-height:1.04;letter-spacing:-1.5px;margin:36px 0 16px;max-width:2850px}
+  h1 span{color:var(--yellow)}
+  .subtitle{position:relative;z-index:1;font-size:36px;opacity:.9;max-width:2600px}
+  .people{position:relative;z-index:1;display:flex;gap:40px;margin-top:38px}
+  .person{background:rgba(255,255,255,.09);border:2px solid rgba(255,255,255,.18);border-radius:22px;padding:18px 32px;flex:1}
+  .person .role{font-size:24px;text-transform:uppercase;letter-spacing:3px;color:var(--yellow);font-weight:700}
+  .person .name{font-size:42px;font-weight:700;margin-top:6px}
+  .person .info{font-size:28px;opacity:.88;margin-top:4px}
+  .yband{flex:none;height:14px;background:linear-gradient(90deg,var(--blue) 50%,var(--yellow) 50%)}
+
+  /* ---------- body ---------- */
+  main{flex:1;padding:36px 90px 30px;display:grid;grid-template-columns:repeat(3,1fr);gap:36px;align-content:start;row-gap:32px}
+  .card{background:#fff;border-radius:28px;padding:32px 40px 36px;box-shadow:0 4px 0 rgba(13,39,71,.06);border:2px solid var(--line)}
+  .span2{grid-column:span 2} .span3{grid-column:span 3}
+  h2{font-family:"Inter Display","Inter",sans-serif;font-size:46px;font-weight:800;color:var(--navy);
+     display:flex;align-items:center;gap:22px;margin-bottom:16px;letter-spacing:-.3px}
+  h2 .n{flex:none;width:68px;height:68px;border-radius:18px;background:var(--navy);color:var(--yellow);
+        display:grid;place-items:center;font-size:36px}
+  h3{font-size:31px;color:var(--blue);font-weight:700;margin:22px 0 8px;text-transform:uppercase;letter-spacing:1.5px}
+  p+p{margin-top:14px}
+  ul{list-style:none} li{position:relative;padding-left:42px;margin:9px 0}
+  li::before{content:"";position:absolute;left:6px;top:15px;width:16px;height:16px;border-radius:4px;background:var(--yellow);transform:rotate(45deg)}
+  ol{list-style:none;counter-reset:t} ol li{counter-increment:t;padding-left:58px}
+  ol li::before{content:counter(t);transform:none;background:var(--blue);color:#fff;border-radius:50%;
+        width:40px;height:40px;top:1px;left:0;font-size:24px;font-weight:700;display:grid;place-items:center}
+  .goal{background:var(--navy);color:#fff;border-radius:20px;padding:26px 32px;font-size:31px;font-weight:500}
+  .goal b{color:var(--yellow)}
+  .kv{border-left:8px solid var(--yellow);padding:6px 0 6px 26px;margin:16px 0}
+  .kv b{display:block;color:var(--navy);font-size:30px}
+  .muted{color:var(--muted)}
+  .stat-row{display:flex;gap:22px;margin-top:22px}
+  .stat{flex:1;background:var(--bg);border-radius:18px;padding:12px 18px;text-align:center}
+  .stat b{display:block;font-size:46px;color:var(--blue);font-family:"Inter Display";font-weight:800;line-height:1.1}
+  .stat span{font-size:24px;color:var(--muted)}
+
+  /* ---------- architecture ---------- */
+  .arch{display:flex;align-items:stretch;gap:0;margin-top:10px}
+  .stage{flex:1;background:var(--bg);border:2px solid var(--line);border-radius:20px;padding:22px 22px 24px;position:relative}
+  .stage .t{font-weight:800;color:var(--navy);font-size:30px;margin-bottom:8px}
+  .stage .d{font-size:24px;color:var(--muted);line-height:1.32}
+  .stage .tag{display:inline-block;margin-top:12px;font-size:22px;font-weight:700;background:var(--navy);color:var(--yellow);
+              padding:5px 14px;border-radius:30px}
+  .arrow{flex:none;width:56px;display:grid;place-items:center;color:var(--blue);font-size:52px;font-weight:800}
+  .archrow2{display:flex;gap:30px;margin-top:30px}
+  .archrow2 .stage{background:#fff8e1;border-color:#f3dc8f}
+  .note{margin-top:26px;background:var(--bg);border-radius:16px;padding:16px 24px;border-left:8px solid var(--blue)}
+  .flowlabel{font-size:24px;color:var(--muted);margin:22px 0 0;text-align:center}
+
+  /* ---------- camera view ---------- */
+  .cam svg{width:100%;height:auto;display:block;border-radius:18px}
+  .legend{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:20px;font-size:25px}
+  .legend i{display:inline-block;width:26px;height:26px;border-radius:6px;vertical-align:-4px;margin-right:10px;border:4px solid}
+
+  /* ---------- plates ---------- */
+  .plates{display:flex;flex-direction:column;gap:22px;margin:18px 0 10px}
+  .plate{display:flex;align-items:stretch;border:5px solid #111;border-radius:14px;overflow:hidden;background:#fff;height:86px;width:fit-content}
+  .plate .eu{width:62px;background:#1a47b8;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;
+             font-weight:800;font-size:24px;padding-bottom:8px}
+  .plate .eu .ua{width:34px;height:24px;margin-bottom:auto;margin-top:12px;background:linear-gradient(#0057b7 50%,#ffd700 50%);border-radius:3px}
+  .plate .eu .stars{margin-bottom:auto;margin-top:10px;font-size:22px;color:#ffd700}
+  .plate .num{font-family:"DejaVu Sans Mono","Liberation Mono",monospace;font-weight:700;font-size:54px;letter-spacing:5px;padding:0 26px;display:flex;align-items:center}
+  .pipe{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}
+  .chip{background:var(--bg);border:2px solid var(--line);border-radius:40px;padding:8px 20px;font-size:25px;font-weight:600;color:var(--navy)}
+  .chip.y{background:var(--yellow);border-color:var(--yellow)}
+  .chip.n{background:var(--navy);border-color:var(--navy);color:#fff}
+  .pipe .a{color:var(--blue);font-weight:800;font-size:34px}
+  code{font-family:"DejaVu Sans Mono",monospace;font-size:24px;background:#eef2f7;padding:2px 10px;border-radius:8px;color:var(--navy)}
+
+  /* ---------- web UI mock ---------- */
+  .browser{border:3px solid #c3cedb;border-radius:18px;overflow:hidden;background:#fff;margin-top:8px}
+  .bar{background:#e7edf4;padding:12px 18px;display:flex;align-items:center;gap:10px}
+  .bar i{width:16px;height:16px;border-radius:50%;background:#c3cedb;display:inline-block}
+  .bar .url{margin-left:14px;background:#fff;border-radius:20px;padding:4px 18px;font-size:20px;color:var(--muted);flex:1}
+  .filters{display:flex;gap:10px;padding:16px 18px 6px;flex-wrap:wrap}
+  .filters span{font-size:20px;border:2px solid var(--line);border-radius:10px;padding:4px 12px;color:var(--muted)}
+  .filters span.on{border-color:var(--blue);color:var(--blue);font-weight:700}
+  table{width:100%;border-collapse:collapse;font-size:21px}
+  th{background:var(--navy);color:#fff;text-align:left;padding:10px 12px;font-weight:600}
+  td{padding:9px 12px;border-bottom:1px solid #e3e9f0;white-space:nowrap}
+  tr:nth-child(even) td{background:#f8fafc}
+  .in{color:var(--green);font-weight:700} .out{color:var(--red);font-weight:700}
+  .star{color:#e7a800;font-size:24px}
+  .mono{font-family:"DejaVu Sans Mono",monospace;font-weight:700}
+  .caption{font-size:21px;color:var(--muted);margin-top:10px;font-style:italic}
+
+  /* ---------- roles ---------- */
+  .roles{display:flex;flex-direction:column;gap:16px;margin-top:6px}
+  .role-row{display:flex;align-items:center;gap:20px;background:var(--bg);border-radius:18px;padding:16px 22px}
+  .role-row .lv{flex:none;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:30px}
+  .role-row b{display:block;color:var(--navy);font-size:29px}
+  .role-row span{font-size:24px;color:var(--muted)}
+
+  /* ---------- tech chips ---------- */
+  .tech{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px}
+  .tech .chip{font-size:27px;padding:10px 24px}
+
+  .conclusion{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border:none}
+  .conclusion h2{color:#fff} .conclusion h2 .n{background:var(--yellow);color:var(--navy)}
+  .conclusion li::before{background:var(--yellow)}
+  .conclusion h3{color:var(--yellow)}
+
+  footer{flex:none;padding:0 90px 36px}
+  .refs{background:#fff;border:2px solid var(--line);border-radius:28px;padding:24px 40px;columns:4;column-gap:44px;font-size:19px;line-height:1.28;color:var(--muted)}
+  .refs h4{column-span:all;font-size:30px;color:var(--navy);margin-bottom:12px}
+  .refs div{break-inside:avoid;margin-bottom:6px}
+  .bottomline{display:flex;justify-content:space-between;margin-top:14px;font-size:24px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <div class="toprow">
+    <div class="school">Волинський науковий ліцей Волинської обласної ради
+      <small>м. Луцьк, Волинська область</small></div>
+    <div class="contest">Конкурс молодіжних інноваційних проєктів<b>«InventorUA» 2026</b>І (обласний) етап</div>
+  </div>
+  <h1>Система автоматичного моніторингу<br>входу/виходу <span>на територію закладу освіти</span></h1>
+  <div class="subtitle">Перетворює звичайні камери відеоспостереження на засіб напівавтоматичного контролю території: фіксує людей, автомобілі й тварин, розпізнає номерні знаки та зберігає фотодокази в базі даних.</div>
+  <div class="people">
+    <div class="person"><div class="role">Автор</div>
+      <div class="name">Пасік Давид Олегович</div>
+      <div class="info">учень 10-В класу Волинського наукового ліцею Волинської обласної ради</div></div>
+    <div class="person"><div class="role">Науковий керівник</div>
+      <div class="name">Щегельський Тарас Сергійович</div>
+      <div class="info">вчитель математики та інформатики, Волинський науковий ліцей Волинської обласної ради</div></div>
+  </div>
+</header>
+<div class="yband"></div>
+
+<main>
+  <!-- Row 1 -->
+  <section class="card">
+    <h2><span class="n">1</span>Актуальність</h2>
+    <p>Складна безпекова ситуація в Україні вимагає від закладів освіти та підприємств постійного контролю території.</p>
+    <ul>
+      <li>Цілодобове чергування охорони — це значні витрати, а людський фактор не виключає помилок.</li>
+      <li>Камери встановлені майже скрізь, але лише <b>записують відео</b>, яке переглядають уже після події.</li>
+      <li>Знайти потрібний епізод серед сотень годин архіву майже неможливо.</li>
+      <li>Комерційна відеоаналітика дорога, прив’язана до одного виробника й часто <b>не підтримує українські номери</b>.</li>
+    </ul>
+    <div class="goal" style="margin-top:22px;font-size:26px"><b>Ідея:</b> закладам освіти потрібне недороге, гнучке та відкрите рішення, яке використовує вже встановлені камери.</div>
+  </section>
+
+  <section class="card">
+    <h2><span class="n">2</span>Мета і завдання</h2>
+    <div class="goal"><b>Мета:</b> розробити програмну систему, яка автоматично фіксує факти входу та виходу людей, автомобілів і тварин на територію ліцею, зберігає підтверджувальні фото та надає зручний веб-доступ до записів.</div>
+    <h3>Завдання</h3>
+    <ol>
+      <li>Організувати отримання відео з довільної кількості мережевих і USB-камер.</li>
+      <li>Реалізувати виявлення та трекінг об’єктів і визначення напрямку руху.</li>
+      <li>Розпізнавати українські та європейські номерні знаки.</li>
+      <li>Зберігати події з фото в MySQL з автоматичним очищенням.</li>
+      <li>Створити веб-інтерфейс із різними рівнями прав.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="n">3</span>Об’єкт, предмет, методи</h2>
+    <div class="kv"><b>Об’єкт дослідження</b>процес контролю входу та виходу на територію закладу освіти.</div>
+    <div class="kv"><b>Предмет дослідження</b>методи й програмні засоби автоматичного виявлення, трекінгу об’єктів і розпізнавання номерних знаків у відеопотоках камер спостереження.</div>
+    <h3>Методи</h3>
+    <ul>
+      <li>аналіз існуючих систем відеоаналітики;</li>
+      <li>комп’ютерний зір і глибинне навчання (нейромережа <b>YOLO</b>);</li>
+      <li>багатооб’єктний трекінг (<b>ByteTrack</b>);</li>
+      <li>оптичне розпізнавання символів (OCR) з перевіркою за шаблонами;</li>
+      <li>проєктування баз даних і клієнт-серверних веб-застосунків;</li>
+      <li>тестування на камерах ліцею.</li>
+    </ul>
+  </section>
+
+  <!-- Row 2: architecture + camera -->
+  <section class="card span2">
+    <h2><span class="n">4</span>Як працює система</h2>
+    <div class="arch">
+      <div class="stage"><div class="t">Камери</div><div class="d">Будь-яка кількість. Мережеві (RTSP) або USB. Кожна — в окремому потоці/процесі.</div><span class="tag">OpenCV</span></div>
+      <div class="arrow">→</div>
+      <div class="stage"><div class="t">Виявлення</div><div class="d">Нейромережа знаходить людей, авто й тварин. Для кожної камери задаються класи, що відстежуються.</div><span class="tag">YOLO</span></div>
+      <div class="arrow">→</div>
+      <div class="stage"><div class="t">Трекінг</div><div class="d">Кожен об’єкт отримує ID. Перетин віртуальної лінії визначає напрямок: <b>вхід</b> чи <b>вихід</b>.</div><span class="tag">ByteTrack</span></div>
+      <div class="arrow">→</div>
+      <div class="stage"><div class="t">Номери</div><div class="d">Для авто: детектор номерної таблички + OCR + перевірка формату.</div><span class="tag">YOLO + OCR</span></div>
+    </div>
+    <div class="flowlabel">▼ кожна подія разом із кількома кадрами (кількість налаштовується) ▼</div>
+    <div class="archrow2">
+      <div class="stage"><div class="t">База даних</div><div class="d">Подія: час, камера, тип об’єкта, напрямок, номер, позначка «важливо». Фото — на диску сервера.</div><span class="tag">MySQL</span></div>
+      <div class="stage"><div class="t">Служба очищення</div><div class="d">Фоново видаляє записи, старші за заданий термін. Записи з позначкою «важливо» не видаляються.</div><span class="tag">термін зберігання</span></div>
+      <div class="stage"><div class="t">Веб-сервер</div><div class="d">Пошук і фільтри записів, живий потік з рамками об’єктів, керування камерами та користувачами.</div><span class="tag">FastAPI / Flask</span></div>
+    </div>
+    <p class="note">Для людей і тварин фіксується лише сам факт входу або виходу — особи не розпізнаються. Для автомобілів додатково зчитується номерний знак.</p>
+  </section>
+
+  <section class="card cam">
+    <h2><span class="n">5</span>Погляд камери</h2>
+    <svg viewBox="0 90 900 610" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+      <rect width="900" height="700" fill="#2b3644"/>
+      <polygon points="0,700 900,700 640,300 260,300" fill="#47525f"/>
+      <rect x="0" y="210" width="900" height="90" fill="#3a4654"/>
+      <!-- gate -->
+      <rect x="230" y="160" width="22" height="150" fill="#8b98a7"/><rect x="648" y="160" width="22" height="150" fill="#8b98a7"/>
+      <rect x="252" y="175" width="396" height="14" fill="#c7d0da" opacity=".7"/>
+      <text x="450" y="150" fill="#c7d0da" font-size="26" text-anchor="middle" font-weight="700">ВОРОТА ЛІЦЕЮ</text>
+      <!-- virtual line -->
+      <line x1="40" y1="470" x2="860" y2="470" stroke="#ffc928" stroke-width="7" stroke-dasharray="26 16"/>
+      <text x="48" y="455" fill="#ffc928" font-size="24" font-weight="700">віртуальна лінія</text>
+      <text x="860" y="510" fill="#ffc928" font-size="22" font-weight="700" text-anchor="end">↓ ВХІД   ↑ ВИХІД</text>
+      <!-- car -->
+      <rect x="350" y="355" width="230" height="170" rx="30" fill="#5b8bd6"/>
+      <rect x="378" y="368" width="174" height="60" rx="10" fill="#9fc0ee"/>
+      <rect x="415" y="470" width="100" height="28" rx="4" fill="#fff" stroke="#111" stroke-width="2"/>
+      <text x="465" y="491" font-size="17" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700">AC1234BX</text>
+      <rect x="335" y="340" width="260" height="200" fill="none" stroke="#3fa4ff" stroke-width="6"/>
+      <rect x="335" y="300" width="260" height="40" fill="#3fa4ff"/>
+      <text x="345" y="328" fill="#fff" font-size="22" font-weight="700">авто #7 · AC1234BX</text>
+      <!-- person -->
+      <circle cx="140" cy="540" r="26" fill="#e6c6a8"/>
+      <rect x="110" y="568" width="60" height="100" rx="18" fill="#d06a4c"/>
+      <rect x="92" y="504" width="96" height="176" fill="none" stroke="#22d07a" stroke-width="6"/>
+      <rect x="92" y="466" width="176" height="38" fill="#22d07a"/>
+      <text x="100" y="493" fill="#08331c" font-size="22" font-weight="700">людина #12 ↓</text>
+      <!-- dog -->
+      <ellipse cx="740" cy="610" rx="58" ry="26" fill="#b58753"/>
+      <circle cx="795" cy="588" r="20" fill="#b58753"/>
+      <rect x="700" y="625" width="10" height="34" fill="#b58753"/><rect x="770" y="625" width="10" height="34" fill="#b58753"/>
+      <rect x="670" y="560" width="160" height="110" fill="none" stroke="#ff9a3c" stroke-width="6"/>
+      <rect x="670" y="522" width="160" height="38" fill="#ff9a3c"/>
+      <text x="680" y="549" fill="#3b1d00" font-size="22" font-weight="700">тварина #3</text>
+      <!-- REC -->
+      <circle cx="40" cy="40" r="11" fill="#ff4b4b"/>
+      <text x="60" y="49" fill="#fff" font-size="24" font-weight="700">LIVE · Камера 1 «Головний в’їзд»</text>
+    </svg>
+    <p class="caption">Схематична ілюстрація: об’єкт перетинає лінію, яку адміністратор задає для кожної камери, — і система створює подію.</p>
+  </section>
+
+  <!-- Row 3 -->
+  <section class="card">
+    <h2><span class="n">6</span>Розпізнавання номерів</h2>
+        <div class="pipe">
+      <span class="chip n">кадр авто</span><span class="a">→</span>
+      <span class="chip">детектор таблички (YOLO)</span><span class="a">→</span>
+      <span class="chip">OCR</span><span class="a">→</span>
+      <span class="chip y">перевірка шаблону</span>
+    </div>
+    <div class="plates">
+      <div class="plate"><div class="eu"><span class="ua"></span>UA</div><div class="num">AC 1234 BX</div></div>
+      <div class="plate"><div class="eu"><span class="stars">★</span>PL</div><div class="num">LU 12345</div></div>
+    </div>
+    <h3>Підтримка</h3>
+    <ul>
+      <li>українські номерні знаки (шаблон <code>AA 0000 AA</code>);</li>
+      <li>європейські номерні знаки;</li>
+      <li>OCR-модулі: EasyOCR, PaddleOCR або fast-plate-ocr;</li>
+      <li>перевірка за шаблонами відсіює помилкові прочитання.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="n">7</span>Веб-інтерфейс</h2>
+    <div class="browser">
+      <div class="bar"><i></i><i></i><i></i><span class="url">monitor.lyceum.local / події</span></div>
+      <div class="filters">
+        <span class="on">Сьогодні</span><span>Камера: усі</span><span class="on">Тип: авто</span><span>Напрям</span><span>Номер: AC…</span><span>★ важливі</span>
+      </div>
+      <table>
+        <tr><th>Час</th><th>Камера</th><th>Об’єкт</th><th>Напрям</th><th>Номер</th><th></th></tr>
+        <tr><td>07:52:14</td><td>Головний в’їзд</td><td>авто</td><td class="in">вхід</td><td class="mono">AC1234BX</td><td class="star">★</td></tr>
+        <tr><td>08:01:37</td><td>Хвіртка</td><td>людина</td><td class="in">вхід</td><td>—</td><td></td></tr>
+        <tr><td>08:15:02</td><td>Головний в’їзд</td><td>авто</td><td class="out">вихід</td><td class="mono">AC7781KE</td><td></td></tr>
+        <tr><td>09:40:51</td><td>Двір</td><td>тварина</td><td class="in">вхід</td><td>—</td><td></td></tr>
+        <tr><td>10:05:19</td><td>Головний в’їзд</td><td>авто</td><td class="in">вхід</td><td class="mono">LU12345</td><td></td></tr>
+      </table>
+    </div>
+    <p class="caption">Ілюстрація журналу подій із фільтрами. Кожен запис містить кілька фото.</p>
+    <ul style="margin-top:14px">
+      <li>швидкий пошук записів за фільтрами;</li>
+      <li>живий потік з рамками розпізнаних об’єктів (MJPEG / WebSocket);</li>
+      <li>позначка «★ важливий» — запис не видаляється автоматично.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="n">8</span>Рівні доступу</h2>
+    <div class="roles">
+      <div class="role-row"><div class="lv" style="background:#5a8fd8">1</div><div><b>Перегляд</b><span>записи, фото, живий потік камер</span></div></div>
+      <div class="role-row"><div class="lv" style="background:#e39b16">2</div><div><b>Перегляд і видалення</b><span>+ видалення записів, позначка «важливий»</span></div></div>
+      <div class="role-row"><div class="lv" style="background:var(--navy)">3</div><div><b>Адміністрування</b><span>+ додавання і видалення камер, налаштування класів об’єктів і віртуальних ліній</span></div></div>
+    </div>
+    <h3>Гнучкі налаштування</h3>
+    <ul>
+      <li>для кожної камери: що відстежувати — людей, авто, тварин;</li>
+      <li>кількість фото на одну подію;</li>
+      <li>термін зберігання даних;</li>
+      <li>працює на сервері, доступ — з будь-якого браузера в мережі закладу.</li>
+    </ul>
+  </section>
+
+  <!-- Row 4 -->
+  <section class="card">
+    <h2><span class="n">9</span>Результати</h2>
+    <ul>
+      <li>Розроблено програмну систему мовою <b>Python</b> на основі бібліотек з відкритим кодом.</li>
+      <li>Система працює з <b>довільною кількістю камер</b> — мережевих і USB.</li>
+      <li>Автоматично фіксуються вхід і вихід <b>людей, автомобілів і тварин</b>.</li>
+      <li>Реалізовано розпізнавання <b>українських і європейських</b> номерних знаків.</li>
+      <li>Кожна подія зберігається в MySQL разом із фотодоказами; старі записи видаляються автоматично.</li>
+      <li>Створено веб-інтерфейс з пошуком, живим відео та трьома рівнями прав.</li>
+    </ul>
+    <div class="stat-row">
+      <div class="stat"><b>3</b><span>класи об’єктів</span></div>
+      <div class="stat"><b>∞</b><span>кількість камер</span></div>
+      <div class="stat"><b>3</b><span>рівні прав</span></div>
+    </div>
+  </section>
+
+  <section class="card conclusion">
+    <h2><span class="n">10</span>Висновки</h2>
+    <ul>
+      <li>Система перетворює звичайні камери спостереження на засіб <b>напівавтоматичного контролю</b> території без закупівлі дорогого обладнання.</li>
+      <li>Економить час охорони, підвищує безпеку та створює <b>доказову базу</b> з фотографіями.</li>
+      <li>Завдяки відкритому коду й модульній архітектурі її можна адаптувати для <b>інших шкіл, університетів і підприємств</b>.</li>
+    </ul>
+    <h3>Перспективи розвитку</h3>
+    <ul>
+      <li>сповіщення в Telegram;</li>
+      <li>робота на малопотужних пристроях;</li>
+      <li>додаткові типи аналітики.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="n">11</span>Матеріали</h2>
+    <h3 style="margin-top:0">Програмні засоби</h3>
+    <div class="tech">
+      <span class="chip n">Python</span><span class="chip">OpenCV</span><span class="chip">Ultralytics YOLO</span>
+      <span class="chip">ByteTrack</span><span class="chip">EasyOCR</span><span class="chip">PaddleOCR</span>
+      <span class="chip">fast-plate-ocr</span><span class="chip y">MySQL</span><span class="chip">FastAPI / Flask</span>
+      <span class="chip">RTSP</span><span class="chip">MJPEG</span><span class="chip">WebSocket</span>
+    </div>
+    <h3>Обладнання</h3>
+    <ul>
+      <li>сервер (комп’ютер) для обробки відео та роботи бази даних;</li>
+      <li>IP-камери відеоспостереження та/або USB-камери;</li>
+      <li>локальна мережа закладу освіти.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="refs">
+    <h4>Основні джерела</h4>
+    <div>1. ankandrew. fast-plate-ocr [Computer software]. GitHub.</div>
+    <div>2. Bradski G. The OpenCV library. Dr. Dobb’s Journal of Software Tools, 2000.</div>
+    <div>3. Fette I., Melnikov A. The WebSocket protocol (RFC 6455). IETF, 2011.</div>
+    <div>4. JaidedAI. EasyOCR [Computer software]. GitHub.</div>
+    <div>5. Jocher G., Chaurasia A., Qiu J. Ultralytics YOLO (v8.0.0), 2023.</div>
+    <div>6. Li C. et al. PP-OCRv3: More attempts for the improvement of ultra lightweight OCR system. arXiv:2206.03001, 2022.</div>
+    <div>7. Oracle Corporation. MySQL 8.0 reference manual.</div>
+    <div>8. Pallets. Flask documentation.</div>
+    <div>9. Python Software Foundation. Python documentation.</div>
+    <div>10. Ramírez S. FastAPI [Computer software].</div>
+    <div>11. Redmon J. et al. You only look once: Unified, real-time object detection. CVPR, 2016, pp. 779–788.</div>
+    <div>12. Schulzrinne H. et al. Real-time streaming protocol version 2.0 (RFC 7826). IETF, 2016.</div>
+    <div>13. Zhang Y. et al. ByteTrack: Multi-object tracking by associating every detection box. ECCV 2022, LNCS 13682.</div>
+  </div>
+  <div class="bottomline"><span>Волинський науковий ліцей Волинської обласної ради · м. Луцьк</span><span>InventorUA · 2026</span></div>
+</footer>
+
+</div>
+</body>
+</html>
